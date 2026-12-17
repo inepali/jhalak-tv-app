@@ -1,3 +1,3 @@
 <resources>
-    <string name="app_name">Media Hub</string>
+    <!-- app_name is set per flavor from APP_NAME in env/.env.<platform> (see app/build.gradle). -->
 </resources>

@@ -1,3 +1,13 @@
+# Jhalak TV app
+
+Thin TV shell around the hosted `/cast` page. Builds for Fire TV today, with
+Google TV (Sony etc.), Samsung (Tizen) and LG (webOS) planned.
+See **[docs/PLATFORMS.md](docs/PLATFORMS.md)** for the env-driven build setup.
+
+Quick start: `npm install && npm run android:firetv`
+
+---
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
