@@ -4,6 +4,6 @@ export const RAW_ENV: Record<string, string> = {
   "PLATFORM": "firetv",
   "APP_NAME": "Media Hub",
   "APP_VERSION_NAME": "1.0",
-  "APP_URL": "https://menudisplay.carelocal.net/cast",
+  "APP_URL": "https://jhalak.app/cast",
   "KEEP_AWAKE": "true"
 };

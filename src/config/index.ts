@@ -11,7 +11,7 @@ export type AppConfig = {
 };
 
 const PLATFORMS: Platform[] = ['firetv', 'googletv', 'tizen', 'webos'];
-const DEFAULT_APP_URL = 'https://menudisplay.carelocal.net/cast';
+const DEFAULT_APP_URL = 'https://jhalak.app/cast';
 
 function asPlatform(v: string | undefined): Platform {
   return PLATFORMS.includes(v as Platform) ? (v as Platform) : 'firetv';

@@ -4,11 +4,11 @@ import {buildCastUrl, parseBridgeMessage} from '../src/core/cast';
 describe('buildCastUrl', () => {
   test('adds platform and version', () => {
     expect(
-      buildCastUrl('https://menudisplay.carelocal.net/cast', {
+      buildCastUrl('https://jhalak.app/cast', {
         platform: 'firetv',
         version: '1.0',
       }),
-    ).toBe('https://menudisplay.carelocal.net/cast?platform=firetv&v=1.0');
+    ).toBe('https://jhalak.app/cast?platform=firetv&v=1.0');
   });
   test('keeps existing params and hash, replaces old platform', () => {
     expect(
@@ -37,6 +37,6 @@ describe('buildConfig', () => {
     const c = buildConfig({PLATFORM: 'roku', KEEP_AWAKE: 'false'});
     expect(c.platform).toBe('firetv');
     expect(c.keepAwake).toBe(false);
-    expect(c.appUrl).toBe('https://menudisplay.carelocal.net/cast');
+    expect(c.appUrl).toBe('https://jhalak.app/cast');
   });
 });
